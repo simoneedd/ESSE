@@ -27,3 +27,5 @@ Colore del logo nel file: grigio antracite `#232323` (13,7% K). Fondo della vers
 - Usare foto vere della boutique, non immagini generate.
 
 - Testi approvati: "Ti aspettiamo in Boutique." con la B maiuscola.
+
+- Orari domenica (dicembre 2026): 9:30 – 13:15 · 16:30 – 20:30.
