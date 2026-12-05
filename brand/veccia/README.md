@@ -1,7 +1,7 @@
 # Veccia — risorse di brand
 
 Cliente: **VECCIA Gioielleria**, Caserta.
-Indirizzo da usare nei contenuti: **Via Mazzini 43-45 e Via Mazzini 42, Caserta** (due ingressi). Fondata nel 1930, quattro generazioni. Sito: veccia.it
+Indirizzo da usare nei contenuti: su tre righe: "Via Mazzini 43-45 / Via Mazzini 42 / Caserta" (due ingressi). Fondata nel 1930, quattro generazioni. Sito: veccia.it
 
 ## Logo ufficiale (usare sempre questo)
 
