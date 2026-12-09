@@ -25,3 +25,10 @@ Transition band: there is a band ≤4 px around the dial and ≤7 px around the 
 ## Notes
 - Green reflections on metal stay original, as required: the crown tube and the side of the movement still show reflections of the old green mat.
 - The "40" under the 8 is copied pixel for pixel from the source photo. It was not corrected or redrawn.
+
+## v2: green reflections removed (at the user's request)
+The green reflections of the old mat on the metal parts are now Heritage Taupe. This covers the crown, the crown tube, the side of the movement and the lower edge of the hour hand.
+- Same CIELAB technique as the mat: L* (luminance) stays the original; only the tint changes.
+- 24,389 pixels of the watch changed. All of them had a green tint in the original (0 non-green pixels touched). Max L* deviation is 1.18 (rounding).
+- **The dial face is locked to the original**: 477,991 px, 0 changed, SHA-256 identical. That covers numbers, minute track, counters, logo, SCHAFFHAUSEN, AUTOMATIC, SWISS MADE, the date and the "40" under the 8.
+- The 772 residual pixels with a* < -5 are on the dial face (black with a slight green cast in the original). They were left untouched on purpose.

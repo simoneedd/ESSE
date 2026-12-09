@@ -3,7 +3,7 @@ from PIL import Image, ImageOps, JpegImagePlugin
 OUT=sys.argv[1]
 src=Image.open('/root/.claude/uploads/696760b1-e19c-5a32-ba96-cae7130f75dd/3bef8b64-image.jpg')
 orig=np.array(ImageOps.exif_transpose(src).convert('RGB'))
-m=cv2.cvtColor(cv2.imread('master_bgr.png'),cv2.COLOR_BGR2RGB)
+m=cv2.cvtColor(cv2.imread('master2_bgr.png'),cv2.COLOR_BGR2RGB)
 core=np.load('core.npy'); ring=np.load('ring.npy'); P=np.load('protect.npy').astype(bool)
 cp=np.zeros(core.shape,np.uint8)
 Image.fromarray(m).save(f'{OUT}/VECCIA_IWC_MASTER.png',optimize=True)
@@ -25,6 +25,16 @@ r['luminanza_L_max_scarto_su_tappetino']=round(float(np.abs(labM[...,0]-lab[...,
 r['luminanza_L_scarto_medio']=round(float(np.abs(labM[...,0]-lab[...,0])[ch].mean()),4)
 # 400% crops of dial text (identity check)
 regions={'40_sotto_8':(585,1338,650,1385),'IWC_SCHAFFHAUSEN':(740,780,920,900),'data_VEN_19':(780,880,980,960),'SWISS_MADE':(860,1200,1010,1330),'AUTOMATIC':(860,920,990,990)}
+chc=ch&core
+r['orologio_pixel_ricolorati_riflessi']=int(chc.sum())
+r['orologio_riflessi_scarto_L_max']=round(float(np.abs(labM[...,0]-lab[...,0])[chc].max()),3) if chc.any() else 0
+r['orologio_pixel_modificati_non_verdi_in_origine']=int((chc&~(lab[...,1]<-3)).sum())
+r['pixel_verdi_residui_a<-5']=int((labM[...,1]<-5).sum())
+lock=np.load('dial_lock.npy')
+r['quadrante_bloccato_px']=int(lock.sum())
+r['quadrante_bloccato_pixel_modificati']=int((ch&lock).sum())
+r['sha256_quadrante_orig']=hashlib.sha256(orig[lock].tobytes()).hexdigest()
+r['sha256_quadrante_master']=hashlib.sha256(M[lock].tobytes()).hexdigest()
 r['crop_identici']={k:bool((M[y0:y1,x0:x1]==orig[y0:y1,x0:x1]).all()) for k,(x0,y0,x1,y1) in regions.items()}
 # story 9:16
 H,W=M.shape[:2]; cw=round(H*9/16); ys,xs=np.nonzero(core); cx=(xs.min()+xs.max())//2
