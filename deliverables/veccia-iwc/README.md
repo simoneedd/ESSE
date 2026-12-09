@@ -1,0 +1,27 @@
+# VECCIA mat colour: IWC Pilot Chronograph
+
+Heritage Taupe, #A68464 (RGB 166, 132, 100). The colour change is done in CIELAB. Only a* and b* are replaced; L* (luminance) stays the original. Each pixel keeps its own relative chroma, so grain, shadows and shading are preserved. No generative models were used.
+
+## Files
+- `VECCIA_IWC_MASTER.png`: 1552×2048, original resolution
+- `VECCIA_IWC_STORY.png` / `.jpeg`: 1080×1920 (JPEG quality 100, 4:4:4). This is a crop of the mat at the sides only (x 194–1346), then a proportional scale-down (×0.9375). The watch is not cropped or distorted, and no mat extension was needed.
+- `VECCIA_DIFFERENCE_MAP.png`: orange = changed pixels, cyan = edge of the watch's protected area
+- `VECCIA_CHECK_400.png`: original vs result at 400% (40 under the 8, IWC/SCHAFFHAUSEN, VEN 19, SWISS MADE, AUTOMATIC)
+- `QC_report.json`
+
+## Watch protection
+Geometric mask: dial ellipse plus a hand-drawn polygon for the crown and stem. It is combined with a segmentation that tells the mat (bluish green) apart from the movement's green reflections (olive). The protected area is 585,679 px.
+
+## Check (run on the master PNG, before any scaling or JPEG)
+| Check | Result |
+|---|---|
+| Changed pixels in the watch's protected area | **0** |
+| SHA-256 of the protected area, original = master | identical |
+| "40" under the 8, logo, date, SWISS MADE, AUTOMATIC at 400% | identical |
+| Max L* deviation on the mat (rounding only) | 0.74 |
+
+Transition band: there is a band ≤4 px around the dial and ≤7 px around the crown where mat and watch pixels are mixed. In that band, 4,871 px were recoloured, and only where the colour is mat green (0 recoloured pixels have a non-green hue). This removes the green halo.
+
+## Notes
+- Green reflections on metal stay original, as required: the crown tube and the side of the movement still show reflections of the old green mat.
+- The "40" under the 8 is copied pixel for pixel from the source photo. It was not corrected or redrawn.

@@ -1,0 +1,43 @@
+{
+ "dimensioni": [
+  1552,
+  2048
+ ],
+ "pixel_totali": 3178496,
+ "pixel_modificati": 2576717,
+ "area_protetta_orologio_px": 585679,
+ "pixel_modificati_area_protetta": 0,
+ "sha256_area_protetta_orig": "d64971809fab1fe65eb82f1b15854161b8b631dfc3d378e8f3c433f7ae7f9b88",
+ "sha256_area_protetta_master": "d64971809fab1fe65eb82f1b15854161b8b631dfc3d378e8f3c433f7ae7f9b88",
+ "fascia_di_transizione_px": 20971,
+ "fascia_transizione_ricolorati": 4871,
+ "ricolorati_in_fascia_con_tinta_non_verde": 0,
+ "luminanza_L_max_scarto_su_tappetino": 0.739,
+ "luminanza_L_scarto_medio": 0.0818,
+ "crop_identici": {
+  "40_sotto_8": true,
+  "IWC_SCHAFFHAUSEN": true,
+  "data_VEN_19": true,
+  "SWISS_MADE": true,
+  "AUTOMATIC": true
+ },
+ "story_crop_x": [
+  194,
+  1346
+ ],
+ "orologio_bbox_x": [
+  295,
+  1245
+ ],
+ "story_jpeg": [
+  [
+   1080,
+   1920
+  ],
+  "4:4:4"
+ ],
+ "story_png": [
+  1080,
+  1920
+ ]
+}
