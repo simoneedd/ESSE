@@ -32,3 +32,6 @@ The green reflections of the old mat on the metal parts are now Heritage Taupe. 
 - 24,389 pixels of the watch changed. All of them had a green tint in the original (0 non-green pixels touched). Max L* deviation is 1.18 (rounding).
 - **The dial face is locked to the original**: 477,991 px, 0 changed, SHA-256 identical. That covers numbers, minute track, counters, logo, SCHAFFHAUSEN, AUTOMATIC, SWISS MADE, the date and the "40" under the 8.
 - The 772 residual pixels with a* < -5 are on the dial face (black with a slight green cast in the original). They were left untouched on purpose.
+
+## v3: Story version with VECCIA text
+`VECCIA_IWC_STORY_TEXT.png` / `.jpeg` (1080×1920, JPEG quality 100, 4:4:4). These are a copy of the clean Story with the text added in EB Garamond (free font, OFL licence), colour cream #F4EDE1, with a soft shadow. The text sits only on the mat, above and below the watch: in the watch band (y 575–1400), 0 pixels changed compared with the clean Story. The text-free versions stay available.
