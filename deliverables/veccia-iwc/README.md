@@ -35,3 +35,9 @@ The green reflections of the old mat on the metal parts are now Heritage Taupe. 
 
 ## v3: Story version with VECCIA text
 `VECCIA_IWC_STORY_TEXT.png` / `.jpeg` (1080×1920, JPEG quality 100, 4:4:4). These are a copy of the clean Story with the text added in EB Garamond (free font, OFL licence), colour cream #F4EDE1, with a soft shadow. The text sits only on the mat, above and below the watch: in the watch band (y 575–1400), 0 pixels changed compared with the clean Story. The text-free versions stay available.
+
+## v4: mat colour taken from the user's reference
+The colour was measured on the reference photo, in mat areas away from the watch and the text: Lab ≈ (50, 10.2, 25.2), about RGB 150/112/77. It is warmer and darker than #A68464.
+- Mat: a*/b* set to the reference colour. L* was shifted to the reference's mean brightness (50.5) and contrast kept at 80% of the original, so grain and shadows are preserved.
+- Metal reflections: recoloured with the same tint, with luminance unchanged.
+- Dial face locked: 0 pixels changed, SHA-256 identical. Story with text: 0 pixels changed in the watch band.

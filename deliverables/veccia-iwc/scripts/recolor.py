@@ -2,7 +2,9 @@ import cv2,numpy as np
 o=cv2.imread('orig.png'); P=np.load('protect.npy').astype(bool)
 f=o.astype(np.float32)/255; lab=cv2.cvtColor(f,cv2.COLOR_BGR2Lab)
 L,a,b=lab[...,0],lab[...,1],lab[...,2]
-t=cv2.cvtColor(np.array([[[100,132,166]]],np.float32)/255,cv2.COLOR_BGR2Lab)[0,0]; print('target Lab',t)
+import os
+t=np.array([float(os.environ.get('TL','57.6')),float(os.environ.get('TA','8.45')),float(os.environ.get('TB','22.4'))],np.float32)
+K=float(os.environ.get('LK','1')); print('target Lab',t)
 far=~cv2.dilate(P.astype(np.uint8),np.ones((61,61),np.uint8)).astype(bool)
 ma,mb=np.median(a[far]),np.median(b[far]); C=np.hypot(a,b); Cm=np.median(C[far]); print('mat median L a b C',np.median(L[far]),ma,mb,Cm)
 ratio=np.clip(C/Cm,0,1.6)
@@ -28,6 +30,8 @@ w_ring=w*lw
 w=np.where(ring,w_ring,w); w[core]=0
 np.save('core.npy',core); np.save('ring.npy',ring)
 out=lab.copy()
+Lm=np.median(L[far]); Ln=np.clip(t[0]+K*(L-Lm),0,100) if os.environ.get('TL') else L
+out[...,0]=L*(1-w)+Ln*w
 out[...,1]=a*(1-w)+na*w; out[...,2]=b*(1-w)+nb*w   # L untouched
 r=np.clip(cv2.cvtColor(out,cv2.COLOR_Lab2BGR)*255,0,255).round().astype(np.uint8)
 r[core]=o[core]; r[w==0]=o[w==0]

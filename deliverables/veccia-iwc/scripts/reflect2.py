@@ -1,7 +1,7 @@
 import cv2,numpy as np
 m=cv2.imread('master_bgr.png'); P=np.load('protect.npy').astype(bool)
 lab=cv2.cvtColor(m.astype(np.float32)/255,cv2.COLOR_BGR2Lab); L,a,b=lab[...,0],lab[...,1],lab[...,2]
-t=cv2.cvtColor(np.array([[[100,132,166]]],np.float32)/255,cv2.COLOR_BGR2Lab)[0,0]
+t=np.array([0,10.2,25.2],np.float32)
 zone=cv2.dilate(P.astype(np.uint8),np.ones((7,7),np.uint8)).astype(bool)   # watch + its edge
 w=np.clip((-a-3)/6,0,1); w[~zone]=0
 ratio=np.clip(np.hypot(a,b)/33.66,0,1.6)
