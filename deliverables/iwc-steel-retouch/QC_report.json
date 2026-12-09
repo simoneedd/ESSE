@@ -1,0 +1,28 @@
+{
+ "dimensioni_originale": [
+  1512,
+  2016
+ ],
+ "dimensioni_png": [
+  1512,
+  2016
+ ],
+ "pixel_totali": 3048192,
+ "pixel_modificati_totali": 66623,
+ "pixel_maschera_acciaio": 95502,
+ "pixel_area_protetta_quadrante_vetro": 220704,
+ "pixel_modificati_in_area_protetta": 0,
+ "pixel_modificati_fuori_maschera_acciaio": 0,
+ "sha256_area_protetta_originale": "4677ad775459218aec7cb31768b4cfc8e0d9e65b566e8fb1c66108c30d1f7c38",
+ "sha256_area_protetta_finale": "4677ad775459218aec7cb31768b4cfc8e0d9e65b566e8fb1c66108c30d1f7c38",
+ "sha256_fuori_maschera_originale": "ae463ee3b2e0f5764363799f93e12ae4ed04a6d5767dcdfc704b210389814e58",
+ "sha256_fuori_maschera_finale": "ae463ee3b2e0f5764363799f93e12ae4ed04a6d5767dcdfc704b210389814e58",
+ "delta_medio_in_acciaio": 3.614,
+ "delta_max_in_acciaio": 113,
+ "quota_acciaio_modificata_%": 69.76,
+ "jpeg_size": [
+  1512,
+  2016
+ ],
+ "jpeg_subsampling": "4:4:4"
+}
