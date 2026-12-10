@@ -17,3 +17,9 @@ Text in EB Garamond (OFL), ivory #F5EFE6, with a soft shadow for readability, pl
 | Changed pixels outside the text and its shadow | 0 |
 | Minimum distance between text and watch | 59 px |
 | After scaling: watch area identical to the plainly scaled photo | yes |
+
+## v2: black text, maximum quality
+- Black text (#000) rendered with 4× supersampling, then reduced: sharp edges, no blurriness. It is drawn directly onto the final size, with no second resize of the text.
+- Soft ivory halo (#F5EFE6) behind the letters, part of the text layer, for readability on the darker areas (sleeve, shadows between the branches). The previous dark shadow was removed.
+- Extra file `VECCIA_OMEGA_FIRST_LIGHT_HQ_1125x2000` (PNG + JPEG): the photo's pixels are only cropped, never resampled.
+- Check: 0 changed pixels in the watch's protected area (SHA-256 identical to the source); 0 changed pixels outside the text and its halo; minimum text–watch distance 46 px.
