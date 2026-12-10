@@ -1,0 +1,28 @@
+{
+ "HQ": {
+  "pixel_alterati_area_protetta": 0,
+  "sha256_identico": true,
+  "pixel_alterati_fuori_testi_e_aloni": 0,
+  "distanza_min_testo_orologio_px": 54.0
+ },
+ "STORY": {
+  "pixel_alterati_area_orologio": 0,
+  "pixel_alterati_fuori_testi_e_aloni": 0
+ },
+ "VECCIA_OMEGA_FIRST_LIGHT_ALT_AVORIO": [
+  [
+   1080,
+   1920
+  ],
+  "4:4:4",
+  true
+ ],
+ "VECCIA_OMEGA_FIRST_LIGHT_ALT_AVORIO_HQ_1125x2000": [
+  [
+   1125,
+   2000
+  ],
+  "4:4:4",
+  true
+ ]
+}

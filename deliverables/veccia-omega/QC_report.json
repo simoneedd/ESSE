@@ -1,31 +1,28 @@
 {
- "foto_madre_sha256": "e3f01b7c9e0117440a5889d1997187d137f80d6882a8de391df39a55f782c04e",
- "HQ_1125x2000": {
-  "area_protetta_px": 541571,
+ "HQ": {
   "pixel_alterati_area_protetta": 0,
-  "sha256_area_protetta_madre": "96bd8fbe690cdd894e1b534b2a1dbd4a093b38ab6b924a9b6b2c582969852a69",
-  "sha256_area_protetta_finale": "96bd8fbe690cdd894e1b534b2a1dbd4a093b38ab6b924a9b6b2c582969852a69",
-  "pixel_alterati_fuori_dai_testi_e_alone": 0,
-  "distanza_min_testo_orologio_px": 46.0
+  "sha256_identico": true,
+  "pixel_alterati_fuori_testi_e_aloni": 0,
+  "distanza_min_testo_orologio_px": 54.0
  },
- "STORY_1080x1920": {
-  "pixel_alterati_area_orologio_vs_foto_ridotta": 0,
-  "pixel_alterati_lontano_dai_testi": 0
+ "STORY": {
+  "pixel_alterati_area_orologio": 0,
+  "pixel_alterati_fuori_testi_e_aloni": 0
  },
- "VECCIA_OMEGA_FIRST_LIGHT.jpeg": [
+ "VECCIA_OMEGA_FIRST_LIGHT": [
   [
    1080,
    1920
   ],
-  "4:4:4"
+  "4:4:4",
+  true
  ],
- "VECCIA_OMEGA_FIRST_LIGHT.png_identico_al_render": true,
- "VECCIA_OMEGA_FIRST_LIGHT_HQ_1125x2000.jpeg": [
+ "VECCIA_OMEGA_FIRST_LIGHT_HQ_1125x2000": [
   [
    1125,
    2000
   ],
-  "4:4:4"
- ],
- "VECCIA_OMEGA_FIRST_LIGHT_HQ_1125x2000.png_identico_al_render": true
+  "4:4:4",
+  true
+ ]
 }
