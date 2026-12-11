@@ -1,6 +1,7 @@
 # VECCIA — Moiré Removal Protocol (IMG_1351)
 
-- `output/IMG_1351_demoire_master.png`: master lossless (PNG con profilo ICC originale)
+- `output/IMG_1351_demoire_master_16bit.tif`: master lossless 16 bit/canale (TIFF zlib, ICC originale) — qualità massima
+- `output/IMG_1351_demoire_master.png`: master lossless 8 bit (PNG con profilo ICC originale)
 - `output/IMG_1351_demoire.jpg`: JPEG qualità 100, 4:4:4 (senza sottocampionamento cromatico), ICC originale
 - `output/confronto_prima_dopo.jpg`: anteprima prima/dopo
 - `originale/IMG_1351.jpeg`: file originale, non modificato

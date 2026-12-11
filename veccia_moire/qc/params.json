@@ -1,11 +1,11 @@
 {
- "sigma_big": 90.0,
+ "sigma_big": 140.0,
  "sigma_fine": 1.2,
  "size": [
   1932,
   2576
  ],
- "fabric_px": 2630053,
- "protected_in_fabric_px": 615112,
- "changed_px": 2010239
+ "fabric_px": 2151225,
+ "protected_in_fabric_px": 270341,
+ "changed_px": 1879823
 }

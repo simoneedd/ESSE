@@ -1,15 +1,17 @@
-Dimensioni: originale (upright) 1932x2576 | master PNG (1932, 2576) | JPEG (1932, 2576)
-ICC identico all'originale: PNG True  JPEG True
-JPEG sottocampionamento: 0 (0 = 4:4:4)  | EXIF orientation JPEG: 1
-Pixel fuori maschera: 2966593  max differenza: 0  (bit-identici)
-Pixel modificati: 1730871 (34.8% dell'immagine)  max diff canale: 21
+Dimensioni: originale 1932x2576 | PNG (1932, 2576) | JPEG (1932, 2576) | TIFF16 1932x2576 uint16
+ICC identico all'originale: PNG True  JPEG True  TIFF16 True
+JPEG: qualità 100, sottocampionamento 0 (0 = 4:4:4)
+Pixel fuori maschera: 3097009  max differenza: 0 (bit-identici) | TIFF16 fuori maschera == originale*257: True
+Pixel modificati: 1727565 (34.7% dell'immagine)
+Maschera protettiva completa (gioielli, pietre, smeraldo, montature, scritte; 1,549,793 px): max diff 0
 logo CRIVELLI: max diff 0
 scritta bordo vassoio: max diff 0
-Maschera protettiva completa (tutti i gioielli, pietre, smeraldo, montature, scritte; 1.100.354 px): max diff 0
-Luminanza nelle zone corrette: |dL| medio 0.088, p99 0.299 (scala 0-100) -> luminanza preservata
-Energia oscillazioni cromatiche a* (banda moiré, zone corrette): RMS 0.777 -> 0.231
-Energia oscillazioni cromatiche b* (banda moiré, zone corrette): RMS 1.254 -> 0.345
-Micro-trama tessuto (L alta freq.): 9.242 -> 9.242  (nessuna levigatura)
-Croma fine (grana trama, a*): 0.174 -> 0.208
-Colore medio tessuto corretto a*/b*: -0.84/3.36 -> -0.85/3.38
-JPEG q100 vs master: max diff 4, media 0.210
+albero/sfondo sopra il busto (y<110): max diff 0
+sfondo a destra del busto: max diff 0
+Luminanza nelle zone corrette: |dL| medio 0.099, p99 0.311 (scala 0-100)
+Oscillazioni cromatiche a* (banda moiré): RMS 0.795 -> 0.275  (-65%)
+Oscillazioni cromatiche b* (banda moiré): RMS 1.236 -> 0.397  (-68%)
+Micro-trama tessuto (L alta freq.): 9.276 -> 9.277
+Colore medio tessuto corretto a*/b*: -0.66/3.69 -> -0.68/3.71
+Riflesso di dispersione blu sul busto (778,485): max diff 4 (preservato)
+JPEG q100 vs master PNG: max diff 4, media 0.210
